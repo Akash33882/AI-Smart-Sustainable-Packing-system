@@ -1,0 +1,79 @@
+{
+  "FSSAI": {
+    "source_id": "FSSAI",
+    "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+    "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+    "publication_date": "2022-01-28",
+    "scope": "regulatory context; not a product certificate"
+  },
+  "FAO": {
+    "source_id": "FAO",
+    "title": "FAO Fruit and vegetable processing, chapter 7",
+    "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+    "publication_date": null,
+    "scope": "general packaging principles"
+  },
+  "FAO_DRY": {
+    "source_id": "FAO_DRY",
+    "title": "FAO Selecting products and production methods",
+    "url": "https://www.fao.org/4/w6864e/w6864e08.htm",
+    "publication_date": null,
+    "scope": "dry food moisture protection"
+  },
+  "CEREAL": {
+    "source_id": "CEREAL",
+    "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+    "publication_date": "2022",
+    "scope": "review; qualitative category guidance"
+  },
+  "LETTUCE": {
+    "source_id": "LETTUCE",
+    "title": "UC Davis Crisphead lettuce postharvest facts",
+    "url": "https://postharvest.ucdavis.edu/produce-facts-sheets/lettuce-crisphead",
+    "publication_date": null,
+    "scope": "commodity-specific guidance"
+  },
+  "APPLE": {
+    "source_id": "APPLE",
+    "title": "UC Davis Golden Delicious apple postharvest facts",
+    "url": "https://postharvest.ucdavis.edu/produce-facts-sheets/apple-golden-delicious",
+    "publication_date": "1999-08",
+    "scope": "cultivar-specific guidance"
+  },
+  "COLD": {
+    "source_id": "COLD",
+    "title": "USDA FSIS refrigerator and freezer guidance",
+    "url": "https://ask.fsis.usda.gov/article/How-do-you-know-the-temperature-of-your-refrigerator",
+    "publication_date": null,
+    "scope": "general cold storage guidance, not Indian product standard"
+  },
+  "NATUREFLEX": {
+    "source_id": "NATUREFLEX",
+    "title": "Futamura NatureFlex product family",
+    "url": "https://www.futamuragroup.com/products/natureflex/",
+    "publication_date": null,
+    "scope": "manufacturer family-level claims; grade and finished pack require verification"
+  },
+  "WARM": {
+    "source_id": "WARM",
+    "title": "US EPA WARM v16 background",
+    "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+    "publication_date": "2023-12",
+    "scope": "methodology reference only; no numerical factors imported"
+  },
+  "AURI": {
+    "source_id": "AURI",
+    "title": "AURI packaging guide",
+    "url": "https://www.auri.org/wp-content/uploads/2019/03/auri-packaging-guide-For-Web-Final2.pdf",
+    "publication_date": "2019",
+    "scope": "general moisture and oxygen guidance"
+  },
+  "NKR": {
+    "source_id": "NKR",
+    "title": "Transcendia NatureFlex NKR technical data sheet",
+    "url": "https://www.transcendia.com/sites/default/files/datasheet_download/NatureFlex%20NKR_datasheet.pdf",
+    "publication_date": "2016-09-22",
+    "scope": "Supplier typical film data, not finished pack, US FDA claim only; test temperature/RH not reported; extracted PDF text, screenshot unavailable."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "food_id": "demo_food",
+  "moisture_pct": null,
+  "fat_pct": null,
+  "ph": null,
+  "respiration_rate": null,
+  "target_shelf_life_days": 5,
+  "storage_mode": "refrigerated",
+  "temperature_c": null,
+  "humidity_pct": null,
+  "transport_hours": null,
+  "quantity_units": 100,
+  "food_weight_g_per_unit": 500,
+  "current_material_id": "demo_material_a",
+  "current_package_weight_g": null,
+  "current_package_cost_inr": null,
+  "budget_inr_per_unit": null,
+  "location": null,
+  "recycling_availability": null,
+  "priority_weights": null,
+  "scenario_assumptions": null
+}

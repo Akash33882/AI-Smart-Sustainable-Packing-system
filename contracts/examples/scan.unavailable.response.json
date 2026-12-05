@@ -1,0 +1,10 @@
+{
+  "status": "unavailable",
+  "extracted_text": "",
+  "candidate_matches": [],
+  "confidence": null,
+  "requires_confirmation": true,
+  "warnings": [
+    "OCR unavailable; enter visible label manually."
+  ]
+}

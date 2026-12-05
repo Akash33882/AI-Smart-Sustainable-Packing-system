@@ -1,0 +1,46 @@
+{
+  "assessment_id": "example_assessment",
+  "status": "success",
+  "recommendations": [
+    {
+      "material_id": "example_material",
+      "material_name": "Fictional material (schema example)",
+      "rank": 1,
+      "overall_score": null,
+      "score_breakdown": {},
+      "suitability_status": "eligible",
+      "specifications": {},
+      "estimated_impact": null,
+      "explanation": "Shape-only example of the success branch; eligibility not scientifically established.",
+      "tradeoffs": [
+        "No real scientific evidence."
+      ],
+      "confidence": "unknown",
+      "sources": [
+        {
+          "source_id": "contract_example",
+          "title": "Illustrative contract example only; not actual evidence",
+          "url": null,
+          "value_type": "illustrative",
+          "notes": "Do not use for packaging decisions."
+        }
+      ]
+    }
+  ],
+  "rejected_materials": [],
+  "baseline_impact": null,
+  "pareto_options": [],
+  "warnings": [
+    "Illustrative contract shape only; not a real engine result."
+  ],
+  "data_confidence": "unknown",
+  "sources": [
+    {
+      "source_id": "contract_example",
+      "title": "Illustrative contract example only; not actual evidence",
+      "url": null,
+      "value_type": "illustrative",
+      "notes": "Do not use for packaging decisions."
+    }
+  ]
+}

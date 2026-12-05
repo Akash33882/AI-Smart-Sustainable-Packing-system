@@ -1,0 +1,21 @@
+{
+  "status": "manual",
+  "extracted_text": "PET RIC 5",
+  "candidate_matches": [
+    {
+      "code": "PET",
+      "material_name": "Polyethylene terephthalate",
+      "evidence": "PET"
+    },
+    {
+      "code": "PP",
+      "material_name": "Polypropylene",
+      "evidence": "RIC 5"
+    }
+  ],
+  "confidence": null,
+  "requires_confirmation": true,
+  "warnings": [
+    "Visible markings are candidate identifiers only. Confirm with supplier documentation; no inference of food-contact safety or multilayer composition."
+  ]
+}

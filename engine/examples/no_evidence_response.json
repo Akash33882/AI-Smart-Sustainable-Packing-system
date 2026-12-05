@@ -1,0 +1,725 @@
+{
+  "status": "no_eligible_alternatives",
+  "recommendations": [],
+  "rejected_materials": [
+    {
+      "material_id": "ldpe_pouch",
+      "material_name": "LDPE pouch",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "hdpe_pouch",
+      "material_name": "HDPE pouch",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "pet_jar",
+      "material_name": "PET jar with closure",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "pp_pouch",
+      "material_name": "PP pouch",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FAO_DRY",
+          "title": "FAO Selecting products and production methods",
+          "url": "https://www.fao.org/4/w6864e/w6864e08.htm",
+          "publication_date": null,
+          "scope": "dry food moisture protection"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "pp_vented",
+      "material_name": "Vented PP tray",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "paperboard_box",
+      "material_name": "Uncoated paperboard box",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "coated_paper",
+      "material_name": "Coated paper wrap",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "glass_jar",
+      "material_name": "Glass jar with closure",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "aluminium_container",
+      "material_name": "Aluminium container with closure",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "multilayer_pouch",
+      "material_name": "Multilayer flexible pouch",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "natureflex_film",
+      "material_name": "NatureFlex NKR cellulose film (supplier grade example)",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "NATUREFLEX",
+          "title": "Futamura NatureFlex product family",
+          "url": "https://www.futamuragroup.com/products/natureflex/",
+          "publication_date": null,
+          "scope": "manufacturer family-level claims; grade and finished pack require verification"
+        },
+        {
+          "source_id": "NKR",
+          "title": "Transcendia NatureFlex NKR technical data sheet",
+          "url": "https://www.transcendia.com/sites/default/files/datasheet_download/NatureFlex%20NKR_datasheet.pdf",
+          "publication_date": "2016-09-22",
+          "scope": "Supplier typical film data, not finished pack, US FDA claim only; test temperature/RH not reported; extracted PDF text, screenshot unavailable."
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "reusable_glass",
+      "material_name": "Returnable glass bottle",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "hdpe_bottle",
+      "material_name": "HDPE bottle with closure",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "pet_bottle",
+      "material_name": "PET bottle with closure",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    }
+  ],
+  "baseline_impact": {
+    "material_id": "ldpe_pouch",
+    "food_id": "rice_grains",
+    "quantity_units": 1000,
+    "food_quantity_kg": 500.0,
+    "target_shelf_life_days": 30.0,
+    "preservation_requirement_id": "rice_grains:ambient:30.0",
+    "packaging_used_kg": null,
+    "packaging_discarded_kg": null,
+    "spoilage_fraction": null,
+    "food_waste_kg": null,
+    "food_waste_range_kg": null,
+    "delivered_food_kg": null,
+    "packaging_cost_inr": null,
+    "food_loss_value_inr": null,
+    "packaging_emissions_kgco2e": null,
+    "food_waste_emissions_kgco2e": null,
+    "combined_emissions_kgco2e": null,
+    "combined_emissions_range_kgco2e": null,
+    "combined_per_kg_delivered_kgco2e": null,
+    "packaging_boundary": null,
+    "food_boundary": null,
+    "factor_source": null,
+    "value_status": "explicit_scenario_not_prediction",
+    "factor_provenance_status": "missing_reference",
+    "assumptions": {
+      "package_weight_g": null,
+      "package_cost_inr": null,
+      "discard_fraction": null,
+      "spoilage_fraction": null,
+      "spoilage_range": null,
+      "food_price_inr_per_kg": null,
+      "packaging_factor_kgco2e_per_kg": null,
+      "food_factor_kgco2e_per_kg": null,
+      "non_overlapping_factors": null,
+      "factor_source": null
+    },
+    "missing_data": [
+      "package_weight_g",
+      "package_cost_inr",
+      "discard_fraction",
+      "spoilage_fraction",
+      "packaging_factor_kgco2e_per_kg",
+      "food_factor_kgco2e_per_kg",
+      "packaging_boundary",
+      "food_boundary"
+    ]
+  },
+  "pareto_options": {
+    "status": "unavailable",
+    "non_dominated": [],
+    "lowest_cost": null,
+    "lowest_environmental_impact": null,
+    "balanced": null
+  },
+  "warnings": [
+    "Decision support only; no food-safety certification or validated shelf-life prediction.",
+    "Food and packaging scientific values are not imputed. User-attested references are not independently authenticated.",
+    "Environmental estimates are partial scenario calculations, not a full LCA.",
+    "Unknown food characteristics: moisture_pct, fat_pct, ph, respiration_rate",
+    "Current packaging baseline is an arithmetic comparator, not independently screened or validated; verify equivalent preservation before adoption."
+  ],
+  "data_confidence": {
+    "level": "insufficient",
+    "missing_food_fields": [
+      "moisture_pct",
+      "fat_pct",
+      "ph",
+      "respiration_rate"
+    ],
+    "effective_criteria": [],
+    "requested_weights_pct": {
+      "environmental": 35.0,
+      "preservation": 30.0,
+      "affordability": 20.0,
+      "local_recyclability": 15.0
+    },
+    "eligible_count": 0,
+    "basis": "Evidence completeness and provenance, not prediction probability"
+  },
+  "sources": [
+    {
+      "source_id": "APPLE",
+      "title": "UC Davis Golden Delicious apple postharvest facts",
+      "url": "https://postharvest.ucdavis.edu/produce-facts-sheets/apple-golden-delicious",
+      "publication_date": "1999-08",
+      "scope": "cultivar-specific guidance"
+    },
+    {
+      "source_id": "AURI",
+      "title": "AURI packaging guide",
+      "url": "https://www.auri.org/wp-content/uploads/2019/03/auri-packaging-guide-For-Web-Final2.pdf",
+      "publication_date": "2019",
+      "scope": "general moisture and oxygen guidance"
+    },
+    {
+      "source_id": "CEREAL",
+      "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+      "publication_date": "2022",
+      "scope": "review; qualitative category guidance"
+    },
+    {
+      "source_id": "COLD",
+      "title": "USDA FSIS refrigerator and freezer guidance",
+      "url": "https://ask.fsis.usda.gov/article/How-do-you-know-the-temperature-of-your-refrigerator",
+      "publication_date": null,
+      "scope": "general cold storage guidance, not Indian product standard"
+    },
+    {
+      "source_id": "FAO",
+      "title": "FAO Fruit and vegetable processing, chapter 7",
+      "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+      "publication_date": null,
+      "scope": "general packaging principles"
+    },
+    {
+      "source_id": "FAO_DRY",
+      "title": "FAO Selecting products and production methods",
+      "url": "https://www.fao.org/4/w6864e/w6864e08.htm",
+      "publication_date": null,
+      "scope": "dry food moisture protection"
+    },
+    {
+      "source_id": "FSSAI",
+      "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+      "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+      "publication_date": "2022-01-28",
+      "scope": "regulatory context; not a product certificate"
+    },
+    {
+      "source_id": "LETTUCE",
+      "title": "UC Davis Crisphead lettuce postharvest facts",
+      "url": "https://postharvest.ucdavis.edu/produce-facts-sheets/lettuce-crisphead",
+      "publication_date": null,
+      "scope": "commodity-specific guidance"
+    },
+    {
+      "source_id": "NATUREFLEX",
+      "title": "Futamura NatureFlex product family",
+      "url": "https://www.futamuragroup.com/products/natureflex/",
+      "publication_date": null,
+      "scope": "manufacturer family-level claims; grade and finished pack require verification"
+    },
+    {
+      "source_id": "NKR",
+      "title": "Transcendia NatureFlex NKR technical data sheet",
+      "url": "https://www.transcendia.com/sites/default/files/datasheet_download/NatureFlex%20NKR_datasheet.pdf",
+      "publication_date": "2016-09-22",
+      "scope": "Supplier typical film data, not finished pack, US FDA claim only; test temperature/RH not reported; extracted PDF text, screenshot unavailable."
+    },
+    {
+      "source_id": "WARM",
+      "title": "US EPA WARM v16 background",
+      "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+      "publication_date": "2023-12",
+      "scope": "methodology reference only; no numerical factors imported"
+    }
+  ]
+}

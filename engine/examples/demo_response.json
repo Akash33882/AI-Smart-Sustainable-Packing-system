@@ -1,0 +1,1578 @@
+{
+  "status": "illustrative_demo",
+  "recommendations": [
+    {
+      "material_id": "pp_pouch",
+      "material_name": "PP pouch",
+      "suitability_status": "illustrative_candidate",
+      "specifications": {
+        "material_id": "pp_pouch",
+        "material_name": "PP pouch",
+        "packaging_format": "flexible pouch",
+        "food_contact_documentation_status": "generic_context_only",
+        "compatible_food_categories": [
+          "rice_grains",
+          "dry_snacks",
+          "bakery",
+          "spices"
+        ],
+        "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+        "temperature_limits_c": null,
+        "otr": null,
+        "otr_test_conditions": null,
+        "wvtr": null,
+        "wvtr_test_conditions": null,
+        "film_thickness_um": null,
+        "moisture_barrier": null,
+        "oxygen_barrier": null,
+        "sealability": null,
+        "package_weight_g": null,
+        "package_cost_inr": null,
+        "recycling_considerations": "PP film stream; confirm acceptance",
+        "disposal_considerations": "PP film stream; confirm acceptance",
+        "carbon_emission_factor_kgco2e_per_kg": null,
+        "carbon_boundary": null,
+        "evidence_source_ids": [
+          "FSSAI",
+          "FAO_DRY"
+        ],
+        "evidence_date": null,
+        "confidence_level": "limited_family_or_generic",
+        "value_status": {
+          "qualitative_context": "sourced_context_and_engineering_screen",
+          "scientific_numeric_fields": "missing",
+          "product_certificate": "missing"
+        },
+        "user_attested_conditions": {
+          "food_contact_status": "documented",
+          "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+          "indian_conformity_attested": true,
+          "scope_food_id": "rice_grains",
+          "scope_storage_mode": "ambient",
+          "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+          "configuration_matches": true,
+          "food_profile_matches": true,
+          "protection_confirmed": [
+            "moisture",
+            "seal"
+          ],
+          "temperature_min_c": 15,
+          "temperature_max_c": 35,
+          "humidity_min_pct": 20,
+          "humidity_max_pct": 80,
+          "tested_shelf_life_days": 45,
+          "tested_transport_hours": 24
+        }
+      },
+      "estimated_impact": {
+        "material_id": "pp_pouch",
+        "food_id": "rice_grains",
+        "quantity_units": 1000,
+        "food_quantity_kg": 500.0,
+        "target_shelf_life_days": 30.0,
+        "preservation_requirement_id": "rice_grains:ambient:30.0",
+        "packaging_used_kg": 9.0,
+        "packaging_discarded_kg": 9.0,
+        "spoilage_fraction": 0.03,
+        "food_waste_kg": 15.0,
+        "food_waste_range_kg": [
+          9.999999999999998,
+          20.0
+        ],
+        "delivered_food_kg": 485.0,
+        "packaging_cost_inr": 4000.0,
+        "food_loss_value_inr": 900.0,
+        "packaging_emissions_kgco2e": 18.0,
+        "food_waste_emissions_kgco2e": 30.0,
+        "combined_emissions_kgco2e": 48.0,
+        "combined_emissions_range_kgco2e": [
+          38.0,
+          58.0
+        ],
+        "combined_per_kg_delivered_kgco2e": 0.09896907216494845,
+        "packaging_boundary": "synthetic packaging production only",
+        "food_boundary": "synthetic lost food production only, excludes packaging",
+        "factor_source": "Illustrative test fixture only",
+        "value_status": "explicit_scenario_not_prediction",
+        "factor_provenance_status": "user_supplied_reference_not_authenticated",
+        "assumptions": {
+          "package_weight_g": 9,
+          "package_cost_inr": 4,
+          "discard_fraction": 1,
+          "spoilage_fraction": 0.03,
+          "spoilage_range": [
+            0.019999999999999997,
+            0.04
+          ],
+          "food_price_inr_per_kg": 60,
+          "packaging_factor_kgco2e_per_kg": 2,
+          "food_factor_kgco2e_per_kg": 2,
+          "non_overlapping_factors": true,
+          "factor_source": "Illustrative test fixture only"
+        },
+        "missing_data": [],
+        "baseline_comparison": {
+          "baseline": {
+            "material_id": "ldpe_pouch",
+            "food_id": "rice_grains",
+            "quantity_units": 1000,
+            "food_quantity_kg": 500.0,
+            "target_shelf_life_days": 30.0,
+            "preservation_requirement_id": "rice_grains:ambient:30.0",
+            "packaging_used_kg": 12.0,
+            "packaging_discarded_kg": 12.0,
+            "spoilage_fraction": 0.02,
+            "food_waste_kg": 10.0,
+            "food_waste_range_kg": [
+              5.0,
+              15.0
+            ],
+            "delivered_food_kg": 490.0,
+            "packaging_cost_inr": 3000.0,
+            "food_loss_value_inr": 600.0,
+            "packaging_emissions_kgco2e": 30.0,
+            "food_waste_emissions_kgco2e": 20.0,
+            "combined_emissions_kgco2e": 50.0,
+            "combined_emissions_range_kgco2e": [
+              40.0,
+              60.0
+            ],
+            "combined_per_kg_delivered_kgco2e": 0.10204081632653061,
+            "packaging_boundary": "synthetic packaging production only",
+            "food_boundary": "synthetic lost food production only, excludes packaging",
+            "factor_source": "Illustrative test fixture only",
+            "value_status": "explicit_scenario_not_prediction",
+            "factor_provenance_status": "user_supplied_reference_not_authenticated",
+            "assumptions": {
+              "package_weight_g": 12.0,
+              "package_cost_inr": 3.0,
+              "discard_fraction": 1,
+              "spoilage_fraction": 0.02,
+              "spoilage_range": [
+                0.01,
+                0.03
+              ],
+              "food_price_inr_per_kg": 60,
+              "packaging_factor_kgco2e_per_kg": 2.5,
+              "food_factor_kgco2e_per_kg": 2,
+              "non_overlapping_factors": true,
+              "factor_source": "Illustrative test fixture only"
+            },
+            "missing_data": []
+          },
+          "alternative": {
+            "material_id": "pp_pouch",
+            "food_id": "rice_grains",
+            "quantity_units": 1000,
+            "food_quantity_kg": 500.0,
+            "target_shelf_life_days": 30.0,
+            "preservation_requirement_id": "rice_grains:ambient:30.0",
+            "packaging_used_kg": 9.0,
+            "packaging_discarded_kg": 9.0,
+            "spoilage_fraction": 0.03,
+            "food_waste_kg": 15.0,
+            "food_waste_range_kg": [
+              9.999999999999998,
+              20.0
+            ],
+            "delivered_food_kg": 485.0,
+            "packaging_cost_inr": 4000.0,
+            "food_loss_value_inr": 900.0,
+            "packaging_emissions_kgco2e": 18.0,
+            "food_waste_emissions_kgco2e": 30.0,
+            "combined_emissions_kgco2e": 48.0,
+            "combined_emissions_range_kgco2e": [
+              38.0,
+              58.0
+            ],
+            "combined_per_kg_delivered_kgco2e": 0.09896907216494845,
+            "packaging_boundary": "synthetic packaging production only",
+            "food_boundary": "synthetic lost food production only, excludes packaging",
+            "factor_source": "Illustrative test fixture only",
+            "value_status": "explicit_scenario_not_prediction",
+            "factor_provenance_status": "user_supplied_reference_not_authenticated",
+            "assumptions": {
+              "package_weight_g": 9,
+              "package_cost_inr": 4,
+              "discard_fraction": 1,
+              "spoilage_fraction": 0.03,
+              "spoilage_range": [
+                0.019999999999999997,
+                0.04
+              ],
+              "food_price_inr_per_kg": 60,
+              "packaging_factor_kgco2e_per_kg": 2,
+              "food_factor_kgco2e_per_kg": 2,
+              "non_overlapping_factors": true,
+              "factor_source": "Illustrative test fixture only"
+            },
+            "missing_data": []
+          },
+          "comparison_basis": "same input food quantity and stated preservation target; actual delivered food can differ; per delivered kg shown separately",
+          "delta": {
+            "packaging_used_kg": -3.0,
+            "packaging_discarded_kg": -3.0,
+            "food_waste_kg": 5.0,
+            "delivered_food_kg": -5.0,
+            "packaging_cost_inr": 1000.0,
+            "food_loss_value_inr": 300.0,
+            "combined_emissions_kgco2e": -2.0
+          },
+          "break_even": {
+            "status": "computed",
+            "additional_food_waste_kg": 6.0,
+            "additional_spoilage_percentage_points": 1.2,
+            "alternative_spoilage_threshold_pct": 3.2,
+            "packaging_emission_saving_kgco2e": 12.0
+          },
+          "warnings": [
+            "Scenario arithmetic does not establish equivalent actual shelf life or safety.",
+            "Combined estimate excludes unmodeled life-cycle stages; compare only matching boundaries."
+          ]
+        }
+      },
+      "explanation": {
+        "positive_factors": [
+          "User-attested evidence covers stated food, protection, storage, transport and target. Not independently verified.",
+          "environmental favorable relative to candidates",
+          "affordability favorable relative to candidates",
+          "local_recyclability favorable relative to candidates"
+        ],
+        "negative_factors": [],
+        "ranking_reason": "Weighted normalized criteria: environmental, preservation, affordability, local_recyclability; lower environmental intensity and cost preferred, higher preservation evidence margin and local acceptance preferred. Relative to this candidate set.",
+        "circular_redesign": [
+          "Evaluate label and closure separation with local collector; validate finished package before changing design.",
+          "Measure actual package mass and assess material reduction only after equivalent barrier, seal, transport and safety validation."
+        ]
+      },
+      "tradeoffs": [
+        "No validated prediction of shelf life or spoilage.",
+        "Local acceptance is user-reported; does not establish actual recycling."
+      ],
+      "confidence": {
+        "level": "illustrative_only",
+        "basis": "Generic catalog plus user-attested scope; no independent certificate authentication",
+        "missing_data": [
+          "moisture_pct",
+          "fat_pct",
+          "ph",
+          "respiration_rate"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FAO_DRY",
+          "title": "FAO Selecting products and production methods",
+          "url": "https://www.fao.org/4/w6864e/w6864e08.htm",
+          "publication_date": null,
+          "scope": "dry food moisture protection"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        },
+        {
+          "source_id": "USER_ATTESTATION",
+          "title": "SYNTHETIC test fixture \u2014 no certificate",
+          "scope": "Illustrative fixture, not actual evidence"
+        },
+        {
+          "source_id": "USER_ATTESTATION",
+          "title": "SYNTHETIC performance fixture \u2014 not a test report",
+          "scope": "Illustrative fixture, not actual evidence"
+        }
+      ],
+      "score_breakdown": {
+        "environmental": {
+          "raw_value": 0.09896907216494845,
+          "normalized_score": 100.0,
+          "effective_weight_pct": 35.0,
+          "weighted_points": 35.0
+        },
+        "preservation": {
+          "raw_value": 1.5,
+          "normalized_score": 50.0,
+          "effective_weight_pct": 30.0,
+          "weighted_points": 15.0
+        },
+        "affordability": {
+          "raw_value": 4,
+          "normalized_score": 93.33333333333333,
+          "effective_weight_pct": 20.0,
+          "weighted_points": 18.666666666666668
+        },
+        "local_recyclability": {
+          "raw_value": 1,
+          "normalized_score": 100.0,
+          "effective_weight_pct": 15.0,
+          "weighted_points": 15.0
+        }
+      },
+      "overall_score": 83.666667,
+      "rank": 1
+    },
+    {
+      "material_id": "pet_jar",
+      "material_name": "PET jar with closure",
+      "suitability_status": "illustrative_candidate",
+      "specifications": {
+        "material_id": "pet_jar",
+        "material_name": "PET jar with closure",
+        "packaging_format": "rigid jar",
+        "food_contact_documentation_status": "generic_context_only",
+        "compatible_food_categories": [
+          "rice_grains",
+          "dry_snacks",
+          "spices"
+        ],
+        "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+        "temperature_limits_c": null,
+        "otr": null,
+        "otr_test_conditions": null,
+        "wvtr": null,
+        "wvtr_test_conditions": null,
+        "film_thickness_um": null,
+        "moisture_barrier": null,
+        "oxygen_barrier": null,
+        "sealability": null,
+        "package_weight_g": null,
+        "package_cost_inr": null,
+        "recycling_considerations": "PET rigid stream; confirm closure and label compatibility",
+        "disposal_considerations": "PET rigid stream; confirm closure and label compatibility",
+        "carbon_emission_factor_kgco2e_per_kg": null,
+        "carbon_boundary": null,
+        "evidence_source_ids": [
+          "FSSAI"
+        ],
+        "evidence_date": "2022-01-28",
+        "confidence_level": "limited_family_or_generic",
+        "value_status": {
+          "qualitative_context": "sourced_context_and_engineering_screen",
+          "scientific_numeric_fields": "missing",
+          "product_certificate": "missing"
+        },
+        "user_attested_conditions": {
+          "food_contact_status": "documented",
+          "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+          "indian_conformity_attested": true,
+          "scope_food_id": "rice_grains",
+          "scope_storage_mode": "ambient",
+          "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+          "configuration_matches": true,
+          "food_profile_matches": true,
+          "protection_confirmed": [
+            "moisture",
+            "seal"
+          ],
+          "temperature_min_c": 15,
+          "temperature_max_c": 35,
+          "humidity_min_pct": 20,
+          "humidity_max_pct": 80,
+          "tested_shelf_life_days": 60,
+          "tested_transport_hours": 24
+        }
+      },
+      "estimated_impact": {
+        "material_id": "pet_jar",
+        "food_id": "rice_grains",
+        "quantity_units": 1000,
+        "food_quantity_kg": 500.0,
+        "target_shelf_life_days": 30.0,
+        "preservation_requirement_id": "rice_grains:ambient:30.0",
+        "packaging_used_kg": 55.0,
+        "packaging_discarded_kg": 55.0,
+        "spoilage_fraction": 0.01,
+        "food_waste_kg": 5.0,
+        "food_waste_range_kg": [
+          0.0,
+          10.0
+        ],
+        "delivered_food_kg": 495.0,
+        "packaging_cost_inr": 12000.0,
+        "food_loss_value_inr": 300.0,
+        "packaging_emissions_kgco2e": 110.0,
+        "food_waste_emissions_kgco2e": 10.0,
+        "combined_emissions_kgco2e": 120.0,
+        "combined_emissions_range_kgco2e": [
+          110.0,
+          130.0
+        ],
+        "combined_per_kg_delivered_kgco2e": 0.24242424242424243,
+        "packaging_boundary": "synthetic packaging production only",
+        "food_boundary": "synthetic lost food production only, excludes packaging",
+        "factor_source": "Illustrative test fixture only",
+        "value_status": "explicit_scenario_not_prediction",
+        "factor_provenance_status": "user_supplied_reference_not_authenticated",
+        "assumptions": {
+          "package_weight_g": 55,
+          "package_cost_inr": 12,
+          "discard_fraction": 1,
+          "spoilage_fraction": 0.01,
+          "spoilage_range": [
+            0,
+            0.02
+          ],
+          "food_price_inr_per_kg": 60,
+          "packaging_factor_kgco2e_per_kg": 2,
+          "food_factor_kgco2e_per_kg": 2,
+          "non_overlapping_factors": true,
+          "factor_source": "Illustrative test fixture only"
+        },
+        "missing_data": [],
+        "baseline_comparison": {
+          "baseline": {
+            "material_id": "ldpe_pouch",
+            "food_id": "rice_grains",
+            "quantity_units": 1000,
+            "food_quantity_kg": 500.0,
+            "target_shelf_life_days": 30.0,
+            "preservation_requirement_id": "rice_grains:ambient:30.0",
+            "packaging_used_kg": 12.0,
+            "packaging_discarded_kg": 12.0,
+            "spoilage_fraction": 0.02,
+            "food_waste_kg": 10.0,
+            "food_waste_range_kg": [
+              5.0,
+              15.0
+            ],
+            "delivered_food_kg": 490.0,
+            "packaging_cost_inr": 3000.0,
+            "food_loss_value_inr": 600.0,
+            "packaging_emissions_kgco2e": 30.0,
+            "food_waste_emissions_kgco2e": 20.0,
+            "combined_emissions_kgco2e": 50.0,
+            "combined_emissions_range_kgco2e": [
+              40.0,
+              60.0
+            ],
+            "combined_per_kg_delivered_kgco2e": 0.10204081632653061,
+            "packaging_boundary": "synthetic packaging production only",
+            "food_boundary": "synthetic lost food production only, excludes packaging",
+            "factor_source": "Illustrative test fixture only",
+            "value_status": "explicit_scenario_not_prediction",
+            "factor_provenance_status": "user_supplied_reference_not_authenticated",
+            "assumptions": {
+              "package_weight_g": 12.0,
+              "package_cost_inr": 3.0,
+              "discard_fraction": 1,
+              "spoilage_fraction": 0.02,
+              "spoilage_range": [
+                0.01,
+                0.03
+              ],
+              "food_price_inr_per_kg": 60,
+              "packaging_factor_kgco2e_per_kg": 2.5,
+              "food_factor_kgco2e_per_kg": 2,
+              "non_overlapping_factors": true,
+              "factor_source": "Illustrative test fixture only"
+            },
+            "missing_data": []
+          },
+          "alternative": {
+            "material_id": "pet_jar",
+            "food_id": "rice_grains",
+            "quantity_units": 1000,
+            "food_quantity_kg": 500.0,
+            "target_shelf_life_days": 30.0,
+            "preservation_requirement_id": "rice_grains:ambient:30.0",
+            "packaging_used_kg": 55.0,
+            "packaging_discarded_kg": 55.0,
+            "spoilage_fraction": 0.01,
+            "food_waste_kg": 5.0,
+            "food_waste_range_kg": [
+              0.0,
+              10.0
+            ],
+            "delivered_food_kg": 495.0,
+            "packaging_cost_inr": 12000.0,
+            "food_loss_value_inr": 300.0,
+            "packaging_emissions_kgco2e": 110.0,
+            "food_waste_emissions_kgco2e": 10.0,
+            "combined_emissions_kgco2e": 120.0,
+            "combined_emissions_range_kgco2e": [
+              110.0,
+              130.0
+            ],
+            "combined_per_kg_delivered_kgco2e": 0.24242424242424243,
+            "packaging_boundary": "synthetic packaging production only",
+            "food_boundary": "synthetic lost food production only, excludes packaging",
+            "factor_source": "Illustrative test fixture only",
+            "value_status": "explicit_scenario_not_prediction",
+            "factor_provenance_status": "user_supplied_reference_not_authenticated",
+            "assumptions": {
+              "package_weight_g": 55,
+              "package_cost_inr": 12,
+              "discard_fraction": 1,
+              "spoilage_fraction": 0.01,
+              "spoilage_range": [
+                0,
+                0.02
+              ],
+              "food_price_inr_per_kg": 60,
+              "packaging_factor_kgco2e_per_kg": 2,
+              "food_factor_kgco2e_per_kg": 2,
+              "non_overlapping_factors": true,
+              "factor_source": "Illustrative test fixture only"
+            },
+            "missing_data": []
+          },
+          "comparison_basis": "same input food quantity and stated preservation target; actual delivered food can differ; per delivered kg shown separately",
+          "delta": {
+            "packaging_used_kg": 43.0,
+            "packaging_discarded_kg": 43.0,
+            "food_waste_kg": -5.0,
+            "delivered_food_kg": 5.0,
+            "packaging_cost_inr": 9000.0,
+            "food_loss_value_inr": -300.0,
+            "combined_emissions_kgco2e": 70.0
+          },
+          "break_even": {
+            "status": "no_packaging_emission_benefit",
+            "additional_food_waste_kg": null,
+            "additional_spoilage_percentage_points": null,
+            "alternative_spoilage_threshold_pct": null,
+            "packaging_emission_saving_kgco2e": -80.0
+          },
+          "warnings": [
+            "Scenario arithmetic does not establish equivalent actual shelf life or safety.",
+            "Combined estimate excludes unmodeled life-cycle stages; compare only matching boundaries."
+          ]
+        }
+      },
+      "explanation": {
+        "positive_factors": [
+          "User-attested evidence covers stated food, protection, storage, transport and target. Not independently verified.",
+          "environmental favorable relative to candidates",
+          "preservation favorable relative to candidates",
+          "local_recyclability favorable relative to candidates"
+        ],
+        "negative_factors": [
+          "affordability less favorable relative to candidates"
+        ],
+        "ranking_reason": "Weighted normalized criteria: environmental, preservation, affordability, local_recyclability; lower environmental intensity and cost preferred, higher preservation evidence margin and local acceptance preferred. Relative to this candidate set.",
+        "circular_redesign": [
+          "Evaluate label and closure separation with local collector; validate finished package before changing design.",
+          "Measure actual package mass and assess material reduction only after equivalent barrier, seal, transport and safety validation."
+        ]
+      },
+      "tradeoffs": [
+        "No validated prediction of shelf life or spoilage.",
+        "Local acceptance is user-reported; does not establish actual recycling."
+      ],
+      "confidence": {
+        "level": "illustrative_only",
+        "basis": "Generic catalog plus user-attested scope; no independent certificate authentication",
+        "missing_data": [
+          "moisture_pct",
+          "fat_pct",
+          "ph",
+          "respiration_rate"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        },
+        {
+          "source_id": "USER_ATTESTATION",
+          "title": "SYNTHETIC test fixture \u2014 no certificate",
+          "scope": "Illustrative fixture, not actual evidence"
+        },
+        {
+          "source_id": "USER_ATTESTATION",
+          "title": "SYNTHETIC performance fixture \u2014 not a test report",
+          "scope": "Illustrative fixture, not actual evidence"
+        }
+      ],
+      "score_breakdown": {
+        "environmental": {
+          "raw_value": 0.24242424242424243,
+          "normalized_score": 65.31495626640674,
+          "effective_weight_pct": 35.0,
+          "weighted_points": 22.860234693242358
+        },
+        "preservation": {
+          "raw_value": 2,
+          "normalized_score": 100.0,
+          "effective_weight_pct": 30.0,
+          "weighted_points": 30.0
+        },
+        "affordability": {
+          "raw_value": 12,
+          "normalized_score": 40.0,
+          "effective_weight_pct": 20.0,
+          "weighted_points": 8.0
+        },
+        "local_recyclability": {
+          "raw_value": 1,
+          "normalized_score": 100.0,
+          "effective_weight_pct": 15.0,
+          "weighted_points": 15.0
+        }
+      },
+      "overall_score": 75.860235,
+      "rank": 2
+    },
+    {
+      "material_id": "ldpe_pouch",
+      "material_name": "LDPE pouch",
+      "suitability_status": "illustrative_candidate",
+      "specifications": {
+        "material_id": "ldpe_pouch",
+        "material_name": "LDPE pouch",
+        "packaging_format": "heat-sealable flexible pouch",
+        "food_contact_documentation_status": "generic_context_only",
+        "compatible_food_categories": [
+          "dry_snacks",
+          "bakery",
+          "rice_grains",
+          "frozen_foods"
+        ],
+        "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+        "temperature_limits_c": null,
+        "otr": null,
+        "otr_test_conditions": null,
+        "wvtr": null,
+        "wvtr_test_conditions": null,
+        "film_thickness_um": null,
+        "moisture_barrier": null,
+        "oxygen_barrier": null,
+        "sealability": null,
+        "package_weight_g": null,
+        "package_cost_inr": null,
+        "recycling_considerations": "PE film collection; confirm acceptance of flexible film",
+        "disposal_considerations": "PE film collection; confirm acceptance of flexible film",
+        "carbon_emission_factor_kgco2e_per_kg": null,
+        "carbon_boundary": null,
+        "evidence_source_ids": [
+          "FSSAI",
+          "FAO"
+        ],
+        "evidence_date": null,
+        "confidence_level": "limited_family_or_generic",
+        "value_status": {
+          "qualitative_context": "sourced_context_and_engineering_screen",
+          "scientific_numeric_fields": "missing",
+          "product_certificate": "missing"
+        },
+        "user_attested_conditions": {
+          "food_contact_status": "documented",
+          "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+          "indian_conformity_attested": true,
+          "scope_food_id": "rice_grains",
+          "scope_storage_mode": "ambient",
+          "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+          "configuration_matches": true,
+          "food_profile_matches": true,
+          "protection_confirmed": [
+            "moisture",
+            "seal"
+          ],
+          "temperature_min_c": 15,
+          "temperature_max_c": 35,
+          "humidity_min_pct": 20,
+          "humidity_max_pct": 80,
+          "tested_shelf_life_days": 30,
+          "tested_transport_hours": 24
+        }
+      },
+      "estimated_impact": {
+        "material_id": "ldpe_pouch",
+        "food_id": "rice_grains",
+        "quantity_units": 1000,
+        "food_quantity_kg": 500.0,
+        "target_shelf_life_days": 30.0,
+        "preservation_requirement_id": "rice_grains:ambient:30.0",
+        "packaging_used_kg": 12.0,
+        "packaging_discarded_kg": 12.0,
+        "spoilage_fraction": 0.02,
+        "food_waste_kg": 10.0,
+        "food_waste_range_kg": [
+          5.0,
+          15.0
+        ],
+        "delivered_food_kg": 490.0,
+        "packaging_cost_inr": 3000.0,
+        "food_loss_value_inr": 600.0,
+        "packaging_emissions_kgco2e": 30.0,
+        "food_waste_emissions_kgco2e": 20.0,
+        "combined_emissions_kgco2e": 50.0,
+        "combined_emissions_range_kgco2e": [
+          40.0,
+          60.0
+        ],
+        "combined_per_kg_delivered_kgco2e": 0.10204081632653061,
+        "packaging_boundary": "synthetic packaging production only",
+        "food_boundary": "synthetic lost food production only, excludes packaging",
+        "factor_source": "Illustrative test fixture only",
+        "value_status": "explicit_scenario_not_prediction",
+        "factor_provenance_status": "user_supplied_reference_not_authenticated",
+        "assumptions": {
+          "package_weight_g": 12,
+          "package_cost_inr": 3,
+          "discard_fraction": 1,
+          "spoilage_fraction": 0.02,
+          "spoilage_range": [
+            0.01,
+            0.03
+          ],
+          "food_price_inr_per_kg": 60,
+          "packaging_factor_kgco2e_per_kg": 2.5,
+          "food_factor_kgco2e_per_kg": 2,
+          "non_overlapping_factors": true,
+          "factor_source": "Illustrative test fixture only"
+        },
+        "missing_data": [],
+        "baseline_comparison": {
+          "baseline": {
+            "material_id": "ldpe_pouch",
+            "food_id": "rice_grains",
+            "quantity_units": 1000,
+            "food_quantity_kg": 500.0,
+            "target_shelf_life_days": 30.0,
+            "preservation_requirement_id": "rice_grains:ambient:30.0",
+            "packaging_used_kg": 12.0,
+            "packaging_discarded_kg": 12.0,
+            "spoilage_fraction": 0.02,
+            "food_waste_kg": 10.0,
+            "food_waste_range_kg": [
+              5.0,
+              15.0
+            ],
+            "delivered_food_kg": 490.0,
+            "packaging_cost_inr": 3000.0,
+            "food_loss_value_inr": 600.0,
+            "packaging_emissions_kgco2e": 30.0,
+            "food_waste_emissions_kgco2e": 20.0,
+            "combined_emissions_kgco2e": 50.0,
+            "combined_emissions_range_kgco2e": [
+              40.0,
+              60.0
+            ],
+            "combined_per_kg_delivered_kgco2e": 0.10204081632653061,
+            "packaging_boundary": "synthetic packaging production only",
+            "food_boundary": "synthetic lost food production only, excludes packaging",
+            "factor_source": "Illustrative test fixture only",
+            "value_status": "explicit_scenario_not_prediction",
+            "factor_provenance_status": "user_supplied_reference_not_authenticated",
+            "assumptions": {
+              "package_weight_g": 12.0,
+              "package_cost_inr": 3.0,
+              "discard_fraction": 1,
+              "spoilage_fraction": 0.02,
+              "spoilage_range": [
+                0.01,
+                0.03
+              ],
+              "food_price_inr_per_kg": 60,
+              "packaging_factor_kgco2e_per_kg": 2.5,
+              "food_factor_kgco2e_per_kg": 2,
+              "non_overlapping_factors": true,
+              "factor_source": "Illustrative test fixture only"
+            },
+            "missing_data": []
+          },
+          "alternative": {
+            "material_id": "ldpe_pouch",
+            "food_id": "rice_grains",
+            "quantity_units": 1000,
+            "food_quantity_kg": 500.0,
+            "target_shelf_life_days": 30.0,
+            "preservation_requirement_id": "rice_grains:ambient:30.0",
+            "packaging_used_kg": 12.0,
+            "packaging_discarded_kg": 12.0,
+            "spoilage_fraction": 0.02,
+            "food_waste_kg": 10.0,
+            "food_waste_range_kg": [
+              5.0,
+              15.0
+            ],
+            "delivered_food_kg": 490.0,
+            "packaging_cost_inr": 3000.0,
+            "food_loss_value_inr": 600.0,
+            "packaging_emissions_kgco2e": 30.0,
+            "food_waste_emissions_kgco2e": 20.0,
+            "combined_emissions_kgco2e": 50.0,
+            "combined_emissions_range_kgco2e": [
+              40.0,
+              60.0
+            ],
+            "combined_per_kg_delivered_kgco2e": 0.10204081632653061,
+            "packaging_boundary": "synthetic packaging production only",
+            "food_boundary": "synthetic lost food production only, excludes packaging",
+            "factor_source": "Illustrative test fixture only",
+            "value_status": "explicit_scenario_not_prediction",
+            "factor_provenance_status": "user_supplied_reference_not_authenticated",
+            "assumptions": {
+              "package_weight_g": 12,
+              "package_cost_inr": 3,
+              "discard_fraction": 1,
+              "spoilage_fraction": 0.02,
+              "spoilage_range": [
+                0.01,
+                0.03
+              ],
+              "food_price_inr_per_kg": 60,
+              "packaging_factor_kgco2e_per_kg": 2.5,
+              "food_factor_kgco2e_per_kg": 2,
+              "non_overlapping_factors": true,
+              "factor_source": "Illustrative test fixture only"
+            },
+            "missing_data": []
+          },
+          "comparison_basis": "same input food quantity and stated preservation target; actual delivered food can differ; per delivered kg shown separately",
+          "delta": {
+            "packaging_used_kg": 0.0,
+            "packaging_discarded_kg": 0.0,
+            "food_waste_kg": 0.0,
+            "delivered_food_kg": 0.0,
+            "packaging_cost_inr": 0.0,
+            "food_loss_value_inr": 0.0,
+            "combined_emissions_kgco2e": 0.0
+          },
+          "break_even": {
+            "status": "no_packaging_emission_benefit",
+            "additional_food_waste_kg": null,
+            "additional_spoilage_percentage_points": null,
+            "alternative_spoilage_threshold_pct": null,
+            "packaging_emission_saving_kgco2e": -0.0
+          },
+          "warnings": [
+            "Scenario arithmetic does not establish equivalent actual shelf life or safety.",
+            "Combined estimate excludes unmodeled life-cycle stages; compare only matching boundaries."
+          ]
+        }
+      },
+      "explanation": {
+        "positive_factors": [
+          "User-attested evidence covers stated food, protection, storage, transport and target. Not independently verified.",
+          "environmental favorable relative to candidates",
+          "affordability favorable relative to candidates"
+        ],
+        "negative_factors": [
+          "Local recycling unavailable",
+          "preservation less favorable relative to candidates",
+          "local_recyclability less favorable relative to candidates"
+        ],
+        "ranking_reason": "Weighted normalized criteria: environmental, preservation, affordability, local_recyclability; lower environmental intensity and cost preferred, higher preservation evidence margin and local acceptance preferred. Relative to this candidate set.",
+        "circular_redesign": [
+          "Evaluate label and closure separation with local collector; validate finished package before changing design.",
+          "Measure actual package mass and assess material reduction only after equivalent barrier, seal, transport and safety validation."
+        ]
+      },
+      "tradeoffs": [
+        "No validated prediction of shelf life or spoilage.",
+        "Local acceptance is user-reported; does not establish actual recycling."
+      ],
+      "confidence": {
+        "level": "illustrative_only",
+        "basis": "Generic catalog plus user-attested scope; no independent certificate authentication",
+        "missing_data": [
+          "moisture_pct",
+          "fat_pct",
+          "ph",
+          "respiration_rate"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        },
+        {
+          "source_id": "USER_ATTESTATION",
+          "title": "SYNTHETIC test fixture \u2014 no certificate",
+          "scope": "Illustrative fixture, not actual evidence"
+        },
+        {
+          "source_id": "USER_ATTESTATION",
+          "title": "SYNTHETIC performance fixture \u2014 not a test report",
+          "scope": "Illustrative fixture, not actual evidence"
+        }
+      ],
+      "score_breakdown": {
+        "environmental": {
+          "raw_value": 0.10204081632653061,
+          "normalized_score": 99.25730400382008,
+          "effective_weight_pct": 35.0,
+          "weighted_points": 34.74005640133703
+        },
+        "preservation": {
+          "raw_value": 1.0,
+          "normalized_score": 0.0,
+          "effective_weight_pct": 30.0,
+          "weighted_points": 0.0
+        },
+        "affordability": {
+          "raw_value": 3,
+          "normalized_score": 100.0,
+          "effective_weight_pct": 20.0,
+          "weighted_points": 20.0
+        },
+        "local_recyclability": {
+          "raw_value": 0,
+          "normalized_score": 0.0,
+          "effective_weight_pct": 15.0,
+          "weighted_points": 0.0
+        }
+      },
+      "overall_score": 54.740056,
+      "rank": 3
+    }
+  ],
+  "rejected_materials": [
+    {
+      "material_id": "hdpe_pouch",
+      "material_name": "HDPE pouch",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "pp_vented",
+      "material_name": "Vented PP tray",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "paperboard_box",
+      "material_name": "Uncoated paperboard box",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "coated_paper",
+      "material_name": "Coated paper wrap",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "aluminium_container",
+      "material_name": "Aluminium container with closure",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "multilayer_pouch",
+      "material_name": "Multilayer flexible pouch",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "natureflex_film",
+      "material_name": "NatureFlex NKR cellulose film (supplier grade example)",
+      "suitability_status": "requires_verification",
+      "reasons": [
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "NATUREFLEX",
+          "title": "Futamura NatureFlex product family",
+          "url": "https://www.futamuragroup.com/products/natureflex/",
+          "publication_date": null,
+          "scope": "manufacturer family-level claims; grade and finished pack require verification"
+        },
+        {
+          "source_id": "NKR",
+          "title": "Transcendia NatureFlex NKR technical data sheet",
+          "url": "https://www.transcendia.com/sites/default/files/datasheet_download/NatureFlex%20NKR_datasheet.pdf",
+          "publication_date": "2016-09-22",
+          "scope": "Supplier typical film data, not finished pack, US FDA claim only; test temperature/RH not reported; extracted PDF text, screenshot unavailable."
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "reusable_glass",
+      "material_name": "Returnable glass bottle",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "hdpe_bottle",
+      "material_name": "HDPE bottle with closure",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    },
+    {
+      "material_id": "pet_bottle",
+      "material_name": "PET bottle with closure",
+      "suitability_status": "unsuitable",
+      "reasons": [
+        "Food category not in configuration shortlist.",
+        "Exact finished-package food-contact and performance evidence not supplied.",
+        "Cost unknown; budget compliance cannot be established."
+      ],
+      "sources": [
+        {
+          "source_id": "CEREAL",
+          "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+          "publication_date": "2022",
+          "scope": "review; qualitative category guidance"
+        },
+        {
+          "source_id": "FAO",
+          "title": "FAO Fruit and vegetable processing, chapter 7",
+          "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+          "publication_date": null,
+          "scope": "general packaging principles"
+        },
+        {
+          "source_id": "FSSAI",
+          "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+          "publication_date": "2022-01-28",
+          "scope": "regulatory context; not a product certificate"
+        },
+        {
+          "source_id": "WARM",
+          "title": "US EPA WARM v16 background",
+          "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+          "publication_date": "2023-12",
+          "scope": "methodology reference only; no numerical factors imported"
+        }
+      ]
+    }
+  ],
+  "baseline_impact": {
+    "material_id": "ldpe_pouch",
+    "food_id": "rice_grains",
+    "quantity_units": 1000,
+    "food_quantity_kg": 500.0,
+    "target_shelf_life_days": 30.0,
+    "preservation_requirement_id": "rice_grains:ambient:30.0",
+    "packaging_used_kg": 12.0,
+    "packaging_discarded_kg": 12.0,
+    "spoilage_fraction": 0.02,
+    "food_waste_kg": 10.0,
+    "food_waste_range_kg": [
+      5.0,
+      15.0
+    ],
+    "delivered_food_kg": 490.0,
+    "packaging_cost_inr": 3000.0,
+    "food_loss_value_inr": 600.0,
+    "packaging_emissions_kgco2e": 30.0,
+    "food_waste_emissions_kgco2e": 20.0,
+    "combined_emissions_kgco2e": 50.0,
+    "combined_emissions_range_kgco2e": [
+      40.0,
+      60.0
+    ],
+    "combined_per_kg_delivered_kgco2e": 0.10204081632653061,
+    "packaging_boundary": "synthetic packaging production only",
+    "food_boundary": "synthetic lost food production only, excludes packaging",
+    "factor_source": "Illustrative test fixture only",
+    "value_status": "explicit_scenario_not_prediction",
+    "factor_provenance_status": "user_supplied_reference_not_authenticated",
+    "assumptions": {
+      "package_weight_g": 12.0,
+      "package_cost_inr": 3.0,
+      "discard_fraction": 1,
+      "spoilage_fraction": 0.02,
+      "spoilage_range": [
+        0.01,
+        0.03
+      ],
+      "food_price_inr_per_kg": 60,
+      "packaging_factor_kgco2e_per_kg": 2.5,
+      "food_factor_kgco2e_per_kg": 2,
+      "non_overlapping_factors": true,
+      "factor_source": "Illustrative test fixture only"
+    },
+    "missing_data": []
+  },
+  "pareto_options": {
+    "status": "computed",
+    "non_dominated": [
+      "pp_pouch",
+      "pet_jar",
+      "ldpe_pouch"
+    ],
+    "lowest_cost": "ldpe_pouch",
+    "lowest_environmental_impact": "pp_pouch",
+    "balanced": "pp_pouch"
+  },
+  "warnings": [
+    "ILLUSTRATIVE DEMO ONLY: hypothetical documentation and numerical assumptions are not real product evidence; do not use to procure packaging.",
+    "Decision support only; no food-safety certification or validated shelf-life prediction.",
+    "Food and packaging scientific values are not imputed. User-attested references are not independently authenticated.",
+    "Environmental estimates are partial scenario calculations, not a full LCA.",
+    "Unknown food characteristics: moisture_pct, fat_pct, ph, respiration_rate",
+    "Current packaging baseline is an arithmetic comparator, not independently screened or validated; verify equivalent preservation before adoption."
+  ],
+  "data_confidence": {
+    "level": "illustrative_only",
+    "missing_food_fields": [
+      "moisture_pct",
+      "fat_pct",
+      "ph",
+      "respiration_rate"
+    ],
+    "effective_criteria": [
+      "environmental",
+      "preservation",
+      "affordability",
+      "local_recyclability"
+    ],
+    "requested_weights_pct": {
+      "environmental": 35.0,
+      "preservation": 30.0,
+      "affordability": 20.0,
+      "local_recyclability": 15.0
+    },
+    "eligible_count": 4,
+    "basis": "Evidence completeness and provenance, not prediction probability"
+  },
+  "sources": [
+    {
+      "source_id": "APPLE",
+      "title": "UC Davis Golden Delicious apple postharvest facts",
+      "url": "https://postharvest.ucdavis.edu/produce-facts-sheets/apple-golden-delicious",
+      "publication_date": "1999-08",
+      "scope": "cultivar-specific guidance"
+    },
+    {
+      "source_id": "AURI",
+      "title": "AURI packaging guide",
+      "url": "https://www.auri.org/wp-content/uploads/2019/03/auri-packaging-guide-For-Web-Final2.pdf",
+      "publication_date": "2019",
+      "scope": "general moisture and oxygen guidance"
+    },
+    {
+      "source_id": "CEREAL",
+      "title": "Cereal and Confectionary Packaging: Background, Application and Shelf-Life Extension",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909407/",
+      "publication_date": "2022",
+      "scope": "review; qualitative category guidance"
+    },
+    {
+      "source_id": "COLD",
+      "title": "USDA FSIS refrigerator and freezer guidance",
+      "url": "https://ask.fsis.usda.gov/article/How-do-you-know-the-temperature-of-your-refrigerator",
+      "publication_date": null,
+      "scope": "general cold storage guidance, not Indian product standard"
+    },
+    {
+      "source_id": "FAO",
+      "title": "FAO Fruit and vegetable processing, chapter 7",
+      "url": "https://www.fao.org/4/v5030E/V5030E0h.htm",
+      "publication_date": null,
+      "scope": "general packaging principles"
+    },
+    {
+      "source_id": "FAO_DRY",
+      "title": "FAO Selecting products and production methods",
+      "url": "https://www.fao.org/4/w6864e/w6864e08.htm",
+      "publication_date": null,
+      "scope": "dry food moisture protection"
+    },
+    {
+      "source_id": "FSSAI",
+      "title": "FSSAI packaging regulations, 2018; consolidated 2022",
+      "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Packaging_Labelling_Regulations_28_01_2022.pdf",
+      "publication_date": "2022-01-28",
+      "scope": "regulatory context; not a product certificate"
+    },
+    {
+      "source_id": "LETTUCE",
+      "title": "UC Davis Crisphead lettuce postharvest facts",
+      "url": "https://postharvest.ucdavis.edu/produce-facts-sheets/lettuce-crisphead",
+      "publication_date": null,
+      "scope": "commodity-specific guidance"
+    },
+    {
+      "source_id": "NATUREFLEX",
+      "title": "Futamura NatureFlex product family",
+      "url": "https://www.futamuragroup.com/products/natureflex/",
+      "publication_date": null,
+      "scope": "manufacturer family-level claims; grade and finished pack require verification"
+    },
+    {
+      "source_id": "NKR",
+      "title": "Transcendia NatureFlex NKR technical data sheet",
+      "url": "https://www.transcendia.com/sites/default/files/datasheet_download/NatureFlex%20NKR_datasheet.pdf",
+      "publication_date": "2016-09-22",
+      "scope": "Supplier typical film data, not finished pack, US FDA claim only; test temperature/RH not reported; extracted PDF text, screenshot unavailable."
+    },
+    {
+      "source_id": "WARM",
+      "title": "US EPA WARM v16 background",
+      "url": "https://www.epa.gov/system/files/documents/2023-12/warm-background_v16_dec.pdf",
+      "publication_date": "2023-12",
+      "scope": "methodology reference only; no numerical factors imported"
+    }
+  ]
+}

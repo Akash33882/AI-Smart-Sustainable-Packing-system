@@ -1,0 +1,27 @@
+{
+  "food_id": "rice_grains",
+  "moisture_pct": null,
+  "fat_pct": null,
+  "ph": null,
+  "respiration_rate": null,
+  "target_shelf_life_days": 30,
+  "storage_mode": "ambient",
+  "temperature_c": 25,
+  "humidity_pct": 55,
+  "transport_hours": 12,
+  "quantity_units": 1000,
+  "food_weight_g_per_unit": 500,
+  "current_material_id": "ldpe_pouch",
+  "current_package_weight_g": null,
+  "current_package_cost_inr": null,
+  "budget_inr_per_unit": null,
+  "location": null,
+  "recycling_availability": null,
+  "priority_weights": {
+    "environmental": 35,
+    "preservation": 30,
+    "affordability": 20,
+    "local_recyclability": 15
+  },
+  "scenario_assumptions": null
+}

@@ -1,0 +1,124 @@
+{
+  "food_id": "dry_snacks",
+  "moisture_pct": null,
+  "fat_pct": null,
+  "ph": null,
+  "respiration_rate": null,
+  "target_shelf_life_days": 30,
+  "storage_mode": "ambient",
+  "temperature_c": 25,
+  "humidity_pct": 55,
+  "transport_hours": 12,
+  "quantity_units": 10000,
+  "food_weight_g_per_unit": 200,
+  "current_material_id": "ldpe_pouch",
+  "current_package_weight_g": 15,
+  "current_package_cost_inr": 4,
+  "budget_inr_per_unit": 5,
+  "location": "Illustrative locality",
+  "recycling_availability": {
+    "ldpe_pouch": "available",
+    "pp_pouch": "available"
+  },
+  "priority_weights": {
+    "environment": 35,
+    "preservation": 30,
+    "cost": 20,
+    "recyclability": 15
+  },
+  "scenario_assumptions": {
+    "illustrative_demo": true,
+    "material_evidence": {
+      "ldpe_pouch": {
+        "food_contact_status": "documented",
+        "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+        "indian_conformity_attested": true,
+        "scope_food_id": "dry_snacks",
+        "scope_storage_mode": "ambient",
+        "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+        "configuration_matches": true,
+        "food_profile_matches": true,
+        "protection_confirmed": [
+          "moisture",
+          "oxygen",
+          "seal"
+        ],
+        "temperature_min_c": 15,
+        "temperature_max_c": 35,
+        "humidity_min_pct": 20,
+        "humidity_max_pct": 80,
+        "tested_shelf_life_days": 35,
+        "tested_transport_hours": 24
+      },
+      "pp_pouch": {
+        "food_contact_status": "documented",
+        "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+        "indian_conformity_attested": true,
+        "scope_food_id": "dry_snacks",
+        "scope_storage_mode": "ambient",
+        "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+        "configuration_matches": true,
+        "food_profile_matches": true,
+        "protection_confirmed": [
+          "moisture",
+          "oxygen",
+          "seal"
+        ],
+        "temperature_min_c": 15,
+        "temperature_max_c": 35,
+        "humidity_min_pct": 20,
+        "humidity_max_pct": 80,
+        "tested_shelf_life_days": 35,
+        "tested_transport_hours": 24
+      }
+    },
+    "materials": {
+      "ldpe_pouch": {
+        "package_weight_g": 15,
+        "package_cost_inr": 4,
+        "discard_fraction": 1,
+        "spoilage_fraction": 0.02,
+        "spoilage_range": [
+          0.01,
+          0.08
+        ],
+        "packaging_factor_kgco2e_per_kg": 2,
+        "packaging_boundary": "synthetic packaging production only",
+        "factor_source": "Illustrative test fixture only"
+      },
+      "pp_pouch": {
+        "package_weight_g": 9,
+        "package_cost_inr": 3,
+        "discard_fraction": 1,
+        "spoilage_fraction": 0.02,
+        "spoilage_range": [
+          0.01,
+          0.08
+        ],
+        "packaging_factor_kgco2e_per_kg": 2,
+        "packaging_boundary": "synthetic packaging production only",
+        "factor_source": "Illustrative test fixture only"
+      }
+    },
+    "baseline": {
+      "package_weight_g": 15,
+      "package_cost_inr": 4,
+      "discard_fraction": 1,
+      "spoilage_fraction": 0.02,
+      "spoilage_range": [
+        0.01,
+        0.08
+      ],
+      "packaging_factor_kgco2e_per_kg": 2,
+      "packaging_boundary": "synthetic packaging production only",
+      "factor_source": "Illustrative test fixture only"
+    },
+    "common": {
+      "food_price_inr_per_kg": 60,
+      "food_factor_kgco2e_per_kg": 2,
+      "food_boundary": "synthetic lost food production only, excludes packaging",
+      "non_overlapping_factors": true,
+      "factor_source": "Illustrative test fixture only"
+    }
+  }
+}

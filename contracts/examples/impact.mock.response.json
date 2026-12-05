@@ -1,0 +1,34 @@
+{
+  "status": "mock",
+  "baseline_impact": null,
+  "alternatives": [
+    {
+      "material_id": "demo_material_a",
+      "impact": null,
+      "suitability_status": "illustrative",
+      "warnings": [
+        "MOCK DATA ONLY. Not a packaging recommendation or validated impact calculation."
+      ]
+    },
+    {
+      "material_id": "demo_material_b",
+      "impact": null,
+      "suitability_status": "illustrative",
+      "warnings": [
+        "MOCK DATA ONLY. Not a packaging recommendation or validated impact calculation."
+      ]
+    }
+  ],
+  "warnings": [
+    "MOCK DATA ONLY. Not a packaging recommendation or validated impact calculation."
+  ],
+  "sources": [
+    {
+      "source_id": "mock_fixture",
+      "title": "Synthetic UI fixture; no scientific claim",
+      "url": null,
+      "value_type": "illustrative",
+      "notes": null
+    }
+  ]
+}

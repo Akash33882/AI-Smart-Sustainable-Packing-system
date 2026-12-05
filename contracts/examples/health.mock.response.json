@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "mode": "mock",
+  "engine_ready": false,
+  "database_ready": true,
+  "contract_version": "1.0.0",
+  "warnings": [
+    "Mock mode: illustrative data only; real engine not ready."
+  ]
+}

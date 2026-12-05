@@ -1,0 +1,39 @@
+{
+  "assessment_id": "example_assessment",
+  "status": "no_eligible_materials",
+  "recommendations": [],
+  "rejected_materials": [
+    {
+      "material_id": "example_material",
+      "material_name": "Fictional material",
+      "reasons": [
+        "Example compatibility rejection"
+      ],
+      "suitability_status": "ineligible",
+      "sources": [
+        {
+          "source_id": "contract_example",
+          "title": "Illustrative contract example only; not actual evidence",
+          "url": null,
+          "value_type": "illustrative",
+          "notes": "Do not use for packaging decisions."
+        }
+      ]
+    }
+  ],
+  "baseline_impact": null,
+  "pareto_options": [],
+  "warnings": [
+    "Illustrative contract shape only; not a real engine result."
+  ],
+  "data_confidence": "unknown",
+  "sources": [
+    {
+      "source_id": "contract_example",
+      "title": "Illustrative contract example only; not actual evidence",
+      "url": null,
+      "value_type": "illustrative",
+      "notes": "Do not use for packaging decisions."
+    }
+  ]
+}

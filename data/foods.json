@@ -1,0 +1,249 @@
+[
+  {
+    "food_id": "dry_snacks",
+    "food_name": "Dry snacks",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Not quantified",
+    "storage_mode": "ambient",
+    "storage_temperature_max_c": null,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": null,
+    "required_protection": [
+      "moisture",
+      "oxygen",
+      "seal"
+    ],
+    "source_ids": [
+      "CEREAL",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category"
+  },
+  {
+    "food_id": "bakery",
+    "food_name": "Bakery products (dry baked goods only)",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Not quantified",
+    "storage_mode": "ambient",
+    "storage_temperature_max_c": null,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": null,
+    "required_protection": [
+      "moisture",
+      "seal"
+    ],
+    "source_ids": [
+      "CEREAL",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category"
+  },
+  {
+    "food_id": "fresh_vegetables",
+    "food_name": "Fresh vegetables (lettuce representative)",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Commodity, maturity and temperature specific; measure before gas design",
+    "storage_mode": "chilled",
+    "storage_temperature_max_c": null,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": {
+      "greater_than": 95
+    },
+    "required_protection": [
+      "ventilation",
+      "moisture_management"
+    ],
+    "source_ids": [
+      "LETTUCE",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category",
+    "representative_optimum_temperature_c": [
+      0,
+      0
+    ],
+    "representative_respiration_data": {
+      "unit": "mL CO2/kg/h",
+      "temperature_c": 0,
+      "range": [
+        3,
+        8
+      ],
+      "scope": "Whole crisphead lettuce; varies with maturity and season",
+      "source_id": "LETTUCE"
+    }
+  },
+  {
+    "food_id": "fruits",
+    "food_name": "Fruits (apple representative)",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Commodity, maturity and temperature specific; measure before gas design",
+    "storage_mode": "chilled",
+    "storage_temperature_max_c": null,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": [
+      90,
+      95
+    ],
+    "required_protection": [
+      "ventilation",
+      "moisture_management"
+    ],
+    "source_ids": [
+      "APPLE",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category",
+    "representative_optimum_temperature_c": [
+      -1,
+      1
+    ],
+    "representative_respiration_data": {
+      "unit": "mL CO2/kg/h",
+      "temperature_c": 0,
+      "range": [
+        3,
+        6
+      ],
+      "scope": "Golden Delicious apple; not applicable to all fruit",
+      "source_id": "APPLE"
+    }
+  },
+  {
+    "food_id": "dairy",
+    "food_name": "Dairy (perishable chilled, not UHT)",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Not quantified",
+    "storage_mode": "chilled",
+    "storage_temperature_max_c": 4.4,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": null,
+    "required_protection": [
+      "moisture",
+      "oxygen",
+      "seal",
+      "liquid_containment"
+    ],
+    "source_ids": [
+      "COLD",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category"
+  },
+  {
+    "food_id": "rice_grains",
+    "food_name": "Dry rice and grains",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Not quantified",
+    "storage_mode": "ambient",
+    "storage_temperature_max_c": null,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": null,
+    "required_protection": [
+      "moisture",
+      "seal"
+    ],
+    "source_ids": [
+      "CEREAL",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category"
+  },
+  {
+    "food_id": "spices",
+    "food_name": "Dry spices",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Not quantified",
+    "storage_mode": "ambient",
+    "storage_temperature_max_c": null,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": null,
+    "required_protection": [
+      "moisture",
+      "oxygen",
+      "seal"
+    ],
+    "source_ids": [
+      "FAO_DRY",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category"
+  },
+  {
+    "food_id": "oils",
+    "food_name": "Edible oils",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Not quantified",
+    "storage_mode": "ambient",
+    "storage_temperature_max_c": null,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": null,
+    "required_protection": [
+      "oxygen",
+      "light",
+      "seal",
+      "liquid_containment"
+    ],
+    "source_ids": [
+      "AURI",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category"
+  },
+  {
+    "food_id": "frozen_foods",
+    "food_name": "Frozen foods",
+    "moisture_pct": null,
+    "fat_pct": null,
+    "ph": null,
+    "respiration_rate": null,
+    "respiration_note": "Not quantified",
+    "storage_mode": "frozen",
+    "storage_temperature_max_c": -17.8,
+    "storage_temperature_min_c": null,
+    "storage_humidity_pct": null,
+    "required_protection": [
+      "moisture",
+      "seal",
+      "freeze_resistance"
+    ],
+    "source_ids": [
+      "COLD",
+      "FAO"
+    ],
+    "provenance": "Sourced general context; protection tags are conservative engineering screening rules, not validated product specifications.",
+    "confidence_level": "limited_category"
+  }
+]

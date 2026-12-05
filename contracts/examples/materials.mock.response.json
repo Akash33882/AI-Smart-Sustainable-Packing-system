@@ -1,0 +1,33 @@
+{
+  "mode": "mock",
+  "items": [
+    {
+      "name": "Demo material A (fictional)",
+      "sources": [
+        {
+          "source_id": "mock_fixture",
+          "title": "Synthetic UI integration fixture — not scientific data",
+          "url": null,
+          "value_type": "illustrative",
+          "notes": null
+        }
+      ],
+      "material_id": "demo_material_a",
+      "food_contact_suitability": null
+    },
+    {
+      "name": "Demo material B (fictional)",
+      "sources": [
+        {
+          "source_id": "mock_fixture",
+          "title": "Synthetic UI integration fixture — not scientific data",
+          "url": null,
+          "value_type": "illustrative",
+          "notes": null
+        }
+      ],
+      "material_id": "demo_material_b",
+      "food_contact_suitability": null
+    }
+  ]
+}

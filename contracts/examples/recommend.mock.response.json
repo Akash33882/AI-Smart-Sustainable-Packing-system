@@ -1,0 +1,46 @@
+{
+  "assessment_id": "6e39902dfab544ef98365ede1c9aa092",
+  "status": "mock",
+  "recommendations": [
+    {
+      "material_id": "demo_material_a",
+      "material_name": "Demo material A (fictional)",
+      "rank": 1,
+      "overall_score": null,
+      "score_breakdown": {},
+      "suitability_status": "illustrative",
+      "specifications": {},
+      "estimated_impact": null,
+      "explanation": "UI fixture only; compatibility has not been assessed.",
+      "tradeoffs": [
+        "No real scientific evidence."
+      ],
+      "confidence": "illustrative",
+      "sources": [
+        {
+          "source_id": "mock_fixture",
+          "title": "Synthetic UI fixture; no scientific claim",
+          "url": null,
+          "value_type": "illustrative",
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "rejected_materials": [],
+  "baseline_impact": null,
+  "pareto_options": [],
+  "warnings": [
+    "MOCK DATA ONLY. Not a packaging recommendation or validated impact calculation."
+  ],
+  "data_confidence": "illustrative",
+  "sources": [
+    {
+      "source_id": "mock_fixture",
+      "title": "Synthetic UI fixture; no scientific claim",
+      "url": null,
+      "value_type": "illustrative",
+      "notes": null
+    }
+  ]
+}

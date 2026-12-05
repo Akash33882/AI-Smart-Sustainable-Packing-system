@@ -1,0 +1,22 @@
+{
+  "mode": "mock",
+  "items": [
+    {
+      "name": "Demo food (fictional)",
+      "sources": [
+        {
+          "source_id": "mock_fixture",
+          "title": "Synthetic UI integration fixture — not scientific data",
+          "url": null,
+          "value_type": "illustrative",
+          "notes": null
+        }
+      ],
+      "food_id": "demo_food",
+      "moisture_pct": null,
+      "fat_pct": null,
+      "ph": null,
+      "respiration_rate": null
+    }
+  ]
+}

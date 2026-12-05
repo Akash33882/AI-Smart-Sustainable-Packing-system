@@ -1,0 +1,12 @@
+{
+  "status": "unavailable",
+  "location": "Mysuru",
+  "temperature_c": null,
+  "humidity_pct": null,
+  "timestamp": null,
+  "source": null,
+  "cached": false,
+  "warnings": [
+    "Weather API key not configured. Enter storage conditions manually."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "ENGINE_UNAVAILABLE",
+    "message": "Engine or authoritative catalog unavailable. Check startup logs and configuration.",
+    "details": null
+  }
+}

@@ -1,0 +1,16 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import {BrowserRouter,Route,Routes} from 'react-router-dom';
+import {Layout} from './components/Layout';
+import {Provider} from './lib/context';
+import {Reuse} from './pages/Reuse';
+import {Library,Methodology} from './pages/Library';
+import Overview from './pages/Overview';
+import Assessment from './pages/Assessment';
+import {Dashboard,HistoryPage} from './pages/Dashboard';
+import {Results,Compare} from './pages/Results';
+import {Impact,Simulator} from './pages/Impact';
+import {Scanner,Climate,Redesign,Report} from './pages/Tools';
+import {ButtonLink,Empty} from './components/ui';
+import './styles.css';
+ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><BrowserRouter><Provider><Routes><Route element={<Layout/>}><Route index element={<Overview/>}/><Route path="dashboard" element={<Dashboard/>}/><Route path="assessment" element={<Assessment/>}/><Route path="results" element={<Results/>}/><Route path="impact" element={<Impact/>}/><Route path="simulate" element={<Simulator/>}/><Route path="compare" element={<Compare/>}/><Route path="scan" element={<Scanner/>}/><Route path="climate" element={<Climate/>}/><Route path="redesign" element={<Redesign/>}/><Route path="reuse" element={<Reuse/>}/><Route path="library" element={<Library/>}/><Route path="methodology" element={<Methodology/>}/><Route path="history" element={<HistoryPage/>}/><Route path="report" element={<Report/>}/><Route path="*" element={<Empty title="Page not found" description="Return to the EcoPack workspace." action={<ButtonLink to="/">Go home</ButtonLink>}/>}/></Route></Routes></Provider></BrowserRouter></React.StrictMode>);

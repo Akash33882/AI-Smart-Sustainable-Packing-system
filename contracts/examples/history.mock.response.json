@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "assessment_id": "6e39902dfab544ef98365ede1c9aa092",
+      "created_at": "2026-12-05T08:29:22.606435+00:00",
+      "mode": "mock",
+      "request": {
+        "food_id": "demo_food",
+        "moisture_pct": null,
+        "fat_pct": null,
+        "ph": null,
+        "respiration_rate": null,
+        "target_shelf_life_days": 5.0,
+        "storage_mode": "refrigerated",
+        "temperature_c": null,
+        "humidity_pct": null,
+        "transport_hours": null,
+        "quantity_units": 100,
+        "food_weight_g_per_unit": 500.0,
+        "current_material_id": "demo_material_a",
+        "current_package_weight_g": null,
+        "current_package_cost_inr": null,
+        "budget_inr_per_unit": null,
+        "location": null,
+        "recycling_availability": null,
+        "priority_weights": null,
+        "scenario_assumptions": null
+      },
+      "response": {
+        "assessment_id": "6e39902dfab544ef98365ede1c9aa092",
+        "status": "mock",
+        "recommendations": [
+          {
+            "material_id": "demo_material_a",
+            "material_name": "Demo material A (fictional)",
+            "rank": 1,
+            "overall_score": null,
+            "score_breakdown": {},
+            "suitability_status": "illustrative",
+            "specifications": {},
+            "estimated_impact": null,
+            "explanation": "UI fixture only; compatibility has not been assessed.",
+            "tradeoffs": [
+              "No real scientific evidence."
+            ],
+            "confidence": "illustrative",
+            "sources": [
+              {
+                "source_id": "mock_fixture",
+                "title": "Synthetic UI fixture; no scientific claim",
+                "url": null,
+                "value_type": "illustrative",
+                "notes": null
+              }
+            ]
+          }
+        ],
+        "rejected_materials": [],
+        "baseline_impact": null,
+        "pareto_options": [],
+        "warnings": [
+          "MOCK DATA ONLY. Not a packaging recommendation or validated impact calculation."
+        ],
+        "data_confidence": "illustrative",
+        "sources": [
+          {
+            "source_id": "mock_fixture",
+            "title": "Synthetic UI fixture; no scientific claim",
+            "url": null,
+            "value_type": "illustrative",
+            "notes": null
+          }
+        ]
+      }
+    }
+  ],
+  "total": 1,
+  "limit": 20,
+  "offset": 0
+}

@@ -1,0 +1,190 @@
+{
+  "food_id": "rice_grains",
+  "moisture_pct": null,
+  "fat_pct": null,
+  "ph": null,
+  "respiration_rate": null,
+  "target_shelf_life_days": 30,
+  "storage_mode": "ambient",
+  "temperature_c": 25,
+  "humidity_pct": 55,
+  "transport_hours": 12,
+  "quantity_units": 1000,
+  "food_weight_g_per_unit": 500,
+  "current_material_id": "ldpe_pouch",
+  "current_package_weight_g": 12,
+  "current_package_cost_inr": 3,
+  "budget_inr_per_unit": 20,
+  "location": "Illustrative locality",
+  "recycling_availability": {
+    "ldpe_pouch": false,
+    "pp_pouch": true,
+    "pet_jar": true,
+    "glass_jar": true
+  },
+  "priority_weights": {
+    "environmental": 35,
+    "preservation": 30,
+    "affordability": 20,
+    "local_recyclability": 15
+  },
+  "scenario_assumptions": {
+    "illustrative_demo": true,
+    "material_evidence": {
+      "ldpe_pouch": {
+        "food_contact_status": "documented",
+        "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+        "indian_conformity_attested": true,
+        "scope_food_id": "rice_grains",
+        "scope_storage_mode": "ambient",
+        "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+        "configuration_matches": true,
+        "food_profile_matches": true,
+        "protection_confirmed": [
+          "moisture",
+          "seal"
+        ],
+        "temperature_min_c": 15,
+        "temperature_max_c": 35,
+        "humidity_min_pct": 20,
+        "humidity_max_pct": 80,
+        "tested_shelf_life_days": 30,
+        "tested_transport_hours": 24
+      },
+      "pp_pouch": {
+        "food_contact_status": "documented",
+        "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+        "indian_conformity_attested": true,
+        "scope_food_id": "rice_grains",
+        "scope_storage_mode": "ambient",
+        "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+        "configuration_matches": true,
+        "food_profile_matches": true,
+        "protection_confirmed": [
+          "moisture",
+          "seal"
+        ],
+        "temperature_min_c": 15,
+        "temperature_max_c": 35,
+        "humidity_min_pct": 20,
+        "humidity_max_pct": 80,
+        "tested_shelf_life_days": 45,
+        "tested_transport_hours": 24
+      },
+      "pet_jar": {
+        "food_contact_status": "documented",
+        "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+        "indian_conformity_attested": true,
+        "scope_food_id": "rice_grains",
+        "scope_storage_mode": "ambient",
+        "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+        "configuration_matches": true,
+        "food_profile_matches": true,
+        "protection_confirmed": [
+          "moisture",
+          "seal"
+        ],
+        "temperature_min_c": 15,
+        "temperature_max_c": 35,
+        "humidity_min_pct": 20,
+        "humidity_max_pct": 80,
+        "tested_shelf_life_days": 60,
+        "tested_transport_hours": 24
+      },
+      "glass_jar": {
+        "food_contact_status": "documented",
+        "contact_reference": "SYNTHETIC test fixture \u2014 no certificate",
+        "indian_conformity_attested": true,
+        "scope_food_id": "rice_grains",
+        "scope_storage_mode": "ambient",
+        "performance_reference": "SYNTHETIC performance fixture \u2014 not a test report",
+        "configuration_matches": true,
+        "food_profile_matches": true,
+        "protection_confirmed": [
+          "moisture",
+          "seal"
+        ],
+        "temperature_min_c": 15,
+        "temperature_max_c": 35,
+        "humidity_min_pct": 20,
+        "humidity_max_pct": 80,
+        "tested_shelf_life_days": 60,
+        "tested_transport_hours": 24
+      }
+    },
+    "materials": {
+      "ldpe_pouch": {
+        "package_weight_g": 12,
+        "package_cost_inr": 3,
+        "discard_fraction": 1,
+        "spoilage_fraction": 0.02,
+        "spoilage_range": [
+          0.01,
+          0.03
+        ],
+        "packaging_factor_kgco2e_per_kg": 2.5,
+        "packaging_boundary": "synthetic packaging production only",
+        "factor_source": "Illustrative test fixture only"
+      },
+      "pp_pouch": {
+        "package_weight_g": 9,
+        "package_cost_inr": 4,
+        "discard_fraction": 1,
+        "spoilage_fraction": 0.03,
+        "spoilage_range": [
+          0.019999999999999997,
+          0.04
+        ],
+        "packaging_factor_kgco2e_per_kg": 2,
+        "packaging_boundary": "synthetic packaging production only",
+        "factor_source": "Illustrative test fixture only"
+      },
+      "pet_jar": {
+        "package_weight_g": 55,
+        "package_cost_inr": 12,
+        "discard_fraction": 1,
+        "spoilage_fraction": 0.01,
+        "spoilage_range": [
+          0,
+          0.02
+        ],
+        "packaging_factor_kgco2e_per_kg": 2,
+        "packaging_boundary": "synthetic packaging production only",
+        "factor_source": "Illustrative test fixture only"
+      },
+      "glass_jar": {
+        "package_weight_g": 250,
+        "package_cost_inr": 18,
+        "discard_fraction": 1,
+        "spoilage_fraction": 0.005,
+        "spoilage_range": [
+          0,
+          0.015
+        ],
+        "packaging_factor_kgco2e_per_kg": 1,
+        "packaging_boundary": "synthetic packaging production only",
+        "factor_source": "Illustrative test fixture only"
+      }
+    },
+    "baseline": {
+      "package_weight_g": 12,
+      "package_cost_inr": 3,
+      "discard_fraction": 1,
+      "spoilage_fraction": 0.02,
+      "spoilage_range": [
+        0.01,
+        0.03
+      ],
+      "packaging_factor_kgco2e_per_kg": 2.5,
+      "packaging_boundary": "synthetic packaging production only",
+      "factor_source": "Illustrative test fixture only"
+    },
+    "common": {
+      "food_price_inr_per_kg": 60,
+      "food_factor_kgco2e_per_kg": 2,
+      "food_boundary": "synthetic lost food production only, excludes packaging",
+      "non_overlapping_factors": true,
+      "factor_source": "Illustrative test fixture only"
+    }
+  }
+}

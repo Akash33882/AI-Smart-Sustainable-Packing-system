@@ -1,0 +1,553 @@
+[
+  {
+    "material_id": "ldpe_pouch",
+    "material_name": "LDPE pouch",
+    "packaging_format": "heat-sealable flexible pouch",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "dry_snacks",
+      "bakery",
+      "rice_grains",
+      "frozen_foods"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "PE film collection; confirm acceptance of flexible film",
+    "disposal_considerations": "PE film collection; confirm acceptance of flexible film",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "FAO"
+    ],
+    "evidence_date": null,
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "hdpe_pouch",
+    "material_name": "HDPE pouch",
+    "packaging_format": "flexible pouch",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "rice_grains",
+      "dry_snacks"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "HDPE film collection; confirm acceptance",
+    "disposal_considerations": "HDPE film collection; confirm acceptance",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "CEREAL"
+    ],
+    "evidence_date": "2022",
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "pet_jar",
+    "material_name": "PET jar with closure",
+    "packaging_format": "rigid jar",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "rice_grains",
+      "dry_snacks",
+      "spices"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "PET rigid stream; confirm closure and label compatibility",
+    "disposal_considerations": "PET rigid stream; confirm closure and label compatibility",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI"
+    ],
+    "evidence_date": "2022-01-28",
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "pp_pouch",
+    "material_name": "PP pouch",
+    "packaging_format": "flexible pouch",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "rice_grains",
+      "dry_snacks",
+      "bakery",
+      "spices"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "PP film stream; confirm acceptance",
+    "disposal_considerations": "PP film stream; confirm acceptance",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "FAO_DRY"
+    ],
+    "evidence_date": null,
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "pp_vented",
+    "material_name": "Vented PP tray",
+    "packaging_format": "vented rigid tray",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "fresh_vegetables",
+      "fruits"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "PP rigid stream; check contamination and local acceptance",
+    "disposal_considerations": "PP rigid stream; check contamination and local acceptance",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "FAO"
+    ],
+    "evidence_date": null,
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "paperboard_box",
+    "material_name": "Uncoated paperboard box",
+    "packaging_format": "folding carton",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "bakery",
+      "dry_snacks"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "paper stream if clean and dry; direct contact requires evidence",
+    "disposal_considerations": "paper stream if clean and dry; direct contact requires evidence",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "FAO"
+    ],
+    "evidence_date": null,
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "coated_paper",
+    "material_name": "Coated paper wrap",
+    "packaging_format": "coated wrap",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "bakery",
+      "dry_snacks"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "coating may affect repulpability; confirm mill acceptance",
+    "disposal_considerations": "coating may affect repulpability; confirm mill acceptance",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "FAO"
+    ],
+    "evidence_date": null,
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "glass_jar",
+    "material_name": "Glass jar with closure",
+    "packaging_format": "rigid jar",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "rice_grains",
+      "spices",
+      "oils",
+      "dairy",
+      "dry_snacks"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "glass stream; remove closure if required; breakage risk",
+    "disposal_considerations": "glass stream; remove closure if required; breakage risk",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI"
+    ],
+    "evidence_date": "2022-01-28",
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "aluminium_container",
+    "material_name": "Aluminium container with closure",
+    "packaging_format": "rigid container",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "dry_snacks",
+      "spices",
+      "oils",
+      "bakery"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "metal collection; check coating and food residue",
+    "disposal_considerations": "metal collection; check coating and food residue",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "FAO"
+    ],
+    "evidence_date": null,
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "multilayer_pouch",
+    "material_name": "Multilayer flexible pouch",
+    "packaging_format": "laminated sealed pouch",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "dry_snacks",
+      "rice_grains",
+      "spices",
+      "oils",
+      "frozen_foods",
+      "dairy"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "layer separation difficult; local specialist collection required",
+    "disposal_considerations": "layer separation difficult; local specialist collection required",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "FAO"
+    ],
+    "evidence_date": null,
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "natureflex_film",
+    "material_name": "NatureFlex NKR cellulose film (supplier grade example)",
+    "packaging_format": "compostable film configuration",
+    "food_contact_documentation_status": "supplier_US_FDA_claim_only",
+    "compatible_food_categories": [
+      "dry_snacks",
+      "bakery",
+      "rice_grains",
+      "spices"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": {
+      "value": 0.3,
+      "unit": "cm3/100 in2/24 h",
+      "value_status": "supplier_typical"
+    },
+    "otr_test_conditions": {
+      "method": "ASTM F1927",
+      "temperature_c": null,
+      "relative_humidity_pct": null
+    },
+    "wvtr": {
+      "value": 0.95,
+      "unit": "g/100 in2/24 h",
+      "value_status": "supplier_typical"
+    },
+    "wvtr_test_conditions": {
+      "method": "ASTM E96",
+      "temperature_c": null,
+      "relative_humidity_pct": null
+    },
+    "film_thickness_um": null,
+    "moisture_barrier": "Supplier describes high moisture barrier; not validated for this pack",
+    "oxygen_barrier": "Supplier typical OTR listed; not comparable without conditions",
+    "sealability": "Supplier reports heat sealability; finished pack must be tested",
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "verify grade, finished pack certification and accepted composting route",
+    "disposal_considerations": "verify grade, finished pack certification and accepted composting route",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI",
+      "NATUREFLEX",
+      "NKR"
+    ],
+    "evidence_date": "2016-09-22",
+    "confidence_level": "supplier_typical_limited_conditions",
+    "value_status": {
+      "scientific_numeric_fields": "supplier typical OTR/WVTR; conditions incomplete; not used for automatic safety or scoring",
+      "product_certificate": "missing",
+      "other_numeric_fields": "missing"
+    },
+    "film_thickness_supplier_gauge": [
+      75,
+      90,
+      120
+    ]
+  },
+  {
+    "material_id": "reusable_glass",
+    "material_name": "Returnable glass bottle",
+    "packaging_format": "reusable rigid bottle",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "oils",
+      "dairy"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "return logistics, cleaning and closure validation necessary",
+    "disposal_considerations": "return logistics, cleaning and closure validation necessary",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI"
+    ],
+    "evidence_date": "2022-01-28",
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "hdpe_bottle",
+    "material_name": "HDPE bottle with closure",
+    "packaging_format": "rigid bottle",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "dairy",
+      "oils"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "HDPE rigid stream; confirm local acceptance",
+    "disposal_considerations": "HDPE rigid stream; confirm local acceptance",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI"
+    ],
+    "evidence_date": "2022-01-28",
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  },
+  {
+    "material_id": "pet_bottle",
+    "material_name": "PET bottle with closure",
+    "packaging_format": "rigid bottle",
+    "food_contact_documentation_status": "generic_context_only",
+    "compatible_food_categories": [
+      "oils",
+      "dairy"
+    ],
+    "category_scope_note": "Candidate categories for screening only; engineering shortlist, not validated compatibility.",
+    "temperature_limits_c": null,
+    "otr": null,
+    "otr_test_conditions": null,
+    "wvtr": null,
+    "wvtr_test_conditions": null,
+    "film_thickness_um": null,
+    "moisture_barrier": null,
+    "oxygen_barrier": null,
+    "sealability": null,
+    "package_weight_g": null,
+    "package_cost_inr": null,
+    "recycling_considerations": "PET rigid stream; confirm actual grade",
+    "disposal_considerations": "PET rigid stream; confirm actual grade",
+    "carbon_emission_factor_kgco2e_per_kg": null,
+    "carbon_boundary": null,
+    "evidence_source_ids": [
+      "FSSAI"
+    ],
+    "evidence_date": "2022-01-28",
+    "confidence_level": "limited_family_or_generic",
+    "value_status": {
+      "qualitative_context": "sourced_context_and_engineering_screen",
+      "scientific_numeric_fields": "missing",
+      "product_certificate": "missing"
+    }
+  }
+]
